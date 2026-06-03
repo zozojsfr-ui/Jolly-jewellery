@@ -1,0 +1,6 @@
+{
+  "name": "Jolly Bijoux",
+  "description": "L'éclat quotidien pour des moments inoubliables. Jolly Bijoux propose de la joaillerie fine, sa propre histoire d'artisanat d'art, et un conseiller styliste personnalisé propulsé par l'IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

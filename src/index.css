@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary-brand: #725858;
+  --color-gold-brand: #735c00;
+  --color-gold-light: #fed65b;
+  --color-pink-soft: #f4d2d2;
+  --color-bg-boutique: #fff8f5;
+  --color-text-charcoal: #1e1b18;
+  --color-text-muted: #4f4444;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  
+  .luxury-shadow {
+    box-shadow: 0 20px 40px rgba(74, 63, 63, 0.05); /* warm soft tinted shadow */
+  }
+
+  .luxury-shadow-heavy {
+    box-shadow: 0 30px 60px rgba(74, 63, 63, 0.08);
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+body {
+  background-color: var(--color-bg-boutique);
+  color: var(--color-text-charcoal);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, .font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Custom fade-in and slide-up transition animations */
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+}
